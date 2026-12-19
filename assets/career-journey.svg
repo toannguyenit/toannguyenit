@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="100%" height="100%">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0b0f19" /><stop offset="50%" stop-color="#111827" /><stop offset="100%" stop-color="#0b0f19" /></linearGradient>
+<linearGradient id="track" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="894" y2="0"><stop offset="0%" stop-color="#94a3b8" /><stop offset="35%" stop-color="#f59e0b" /><stop offset="70%" stop-color="#38bdf8" /><stop offset="100%" stop-color="#34d399" /></linearGradient>
+</defs>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+  @keyframes flow { to { stroke-dashoffset: -48; } }
+  @keyframes ping { 0% { r: 7; opacity: 0.9; } 100% { r: 20; opacity: 0; } }
+  .flow { stroke-dasharray: 6 10; animation: flow 1.6s linear infinite; }
+  .ping { animation: ping 2s ease-out infinite; }
+</style>
+<rect width="960" height="316" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="2" />
+<g transform="translate(46, 42)">
+  <text x="0" y="0" fill="#38bdf8" font-size="12" font-weight="800" letter-spacing="1.2" class="sans">CAREER JOURNEY</text>
+  <text x="0" y="28" fill="#ffffff" font-size="23" font-weight="800" class="sans">From the factory floor to factory software</text>
+</g>
+<line x1="66" y1="122" x2="894" y2="122" stroke="url(#track)" stroke-width="3" opacity="0.45" />
+<line x1="66" y1="122" x2="894" y2="122" stroke="url(#track)" stroke-width="3" class="flow" />
+<circle cx="70" cy="122" r="7" fill="#94a3b8" />
+<text x="64" y="106" fill="#e2e8f0" font-size="12.5" font-weight="800" class="sans">2014 – 2018</text>
+<rect x="46" y="144" width="205" height="124" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="1.2" />
+<rect x="60" y="158" width="83" height="20" rx="10" fill="#94a3b8" />
+<text x="101" y="172" text-anchor="middle" fill="#0b0f19" font-size="10.5" font-weight="800" letter-spacing="0.6" class="sans">EDUCATION</text>
+<text x="60" y="204" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">Mechatronics Engineer</text>
+<text x="60" y="230" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">HCMC University of</text>
+<text x="60" y="250" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Technology &amp; Education</text>
+<circle cx="291" cy="122" r="7" fill="#f59e0b" />
+<text x="285" y="106" fill="#fde68a" font-size="12.5" font-weight="800" class="sans">2019 – 2022</text>
+<rect x="267" y="144" width="205" height="124" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2" />
+<rect x="281" y="158" width="112" height="20" rx="10" fill="#f59e0b" />
+<text x="337" y="172" text-anchor="middle" fill="#0b0f19" font-size="10.5" font-weight="800" letter-spacing="0.6" class="sans">MANUFACTURING</text>
+<text x="281" y="204" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">Manufacturing Engineer</text>
+<text x="281" y="230" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Toshiba Industrial Products Asia</text>
+<text x="281" y="250" fill="#fbbf24" font-size="11.5" font-weight="600" class="sans">★ Excellent Engineer 2021, 2022</text>
+<circle cx="512" cy="122" r="7" fill="#38bdf8" />
+<text x="506" y="106" fill="#bae6fd" font-size="12.5" font-weight="800" class="sans">2023 – 2025</text>
+<rect x="488" y="144" width="205" height="124" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+<rect x="502" y="158" width="76" height="20" rx="10" fill="#38bdf8" />
+<text x="540" y="172" text-anchor="middle" fill="#0b0f19" font-size="10.5" font-weight="800" letter-spacing="0.6" class="sans">SOFTWARE</text>
+<text x="502" y="204" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">Web &amp; Backend Developer</text>
+<text x="502" y="230" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Hospital web apps</text>
+<text x="502" y="250" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Y Viet medical platform</text>
+<circle cx="733" cy="122" r="7" fill="#34d399" />
+<circle cx="733" cy="122" r="7" fill="none" stroke="#34d399" stroke-width="2" class="ping" />
+<text x="727" y="106" fill="#a7f3d0" font-size="12.5" font-weight="800" class="sans">2026 – NOW</text>
+<rect x="709" y="144" width="205" height="124" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="1.2" />
+<rect x="723" y="158" width="112" height="20" rx="10" fill="#34d399" />
+<text x="779" y="172" text-anchor="middle" fill="#0b0f19" font-size="10.5" font-weight="800" letter-spacing="0.6" class="sans">SMART FACTORY</text>
+<text x="723" y="204" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">IIoT &amp; Software R&amp;D</text>
+<text x="723" y="230" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Industrial data systems</text>
+<text x="723" y="250" fill="#94a3b8" font-size="11.5" font-weight="600" class="sans">Freelance · AI for operations</text>
+<g transform="translate(46, 296)" font-size="12" class="sans" fill="#94a3b8">
+  <circle cx="5" cy="-4" r="4" fill="#34d399" />
+  <text x="18" y="0">Hybrid profile: <tspan fill="#f8fafc" font-weight="700">I know the machines and I write the software that connects them.</tspan></text>
+</g>
+</svg>
