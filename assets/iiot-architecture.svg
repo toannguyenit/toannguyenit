@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="100%" height="100%">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0b0f19" /><stop offset="50%" stop-color="#111827" /><stop offset="100%" stop-color="#0b0f19" /></linearGradient>
+<linearGradient id="topL1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#78350f" /><stop offset="100%" stop-color="#451a03" /></linearGradient>
+<linearGradient id="topL2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0c4a6e" /><stop offset="100%" stop-color="#082f49" /></linearGradient>
+<linearGradient id="topL3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#065f46" /><stop offset="100%" stop-color="#022c22" /></linearGradient>
+<linearGradient id="topL4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#312e81" /><stop offset="100%" stop-color="#1e1b4b" /></linearGradient>
+</defs>
+<style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+
+    @keyframes f1 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes f2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes f3 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+    @keyframes flow { to { stroke-dashoffset: 48; } }
+    .t-4 { animation: f1 4.5s ease-in-out infinite; }
+    .t-3 { animation: f2 4.5s ease-in-out infinite 0.4s; }
+    .t-2 { animation: f3 4.5s ease-in-out infinite 0.8s; }
+    .bus { stroke-dasharray: 6 6; animation: flow 2s linear infinite; }
+</style>
+<rect width="960" height="540" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="2" />
+<g transform="translate(46, 42)">
+  <text x="0" y="0" fill="#fbbf24" font-size="12" font-weight="800" letter-spacing="1.2" class="sans">FROM SHOP FLOOR TO DECISIONS</text>
+  <text x="0" y="28" fill="#ffffff" font-size="25" font-weight="800" class="sans">Smart Factory IIoT Architecture</text>
+  <rect x="652" y="6" width="216" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+  <text x="760" y="24" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="800" class="sans">Cloud &amp; On-Premise LAN</text>
+</g>
+<line x1="24" y1="88" x2="936" y2="88" stroke="#1e293b" />
+<line x1="436" y1="88" x2="436" y2="500" stroke="#1e293b" stroke-dasharray="4 4" />
+<g transform="translate(46, 108)">
+<rect x="0" y="0" width="366" height="80" rx="12" fill="#1e293b" stroke="#a78bfa" stroke-width="1.2" />
+<rect x="14" y="12" width="30" height="20" rx="6" fill="#a78bfa" />
+<text x="29" y="26" text-anchor="middle" fill="#0b0f19" font-size="11" font-weight="800" class="sans">L4</text>
+<text x="54" y="27" fill="#e9d5ff" font-size="14" font-weight="800" class="sans">Apps &amp; AI</text>
+<text x="18" y="50" fill="#ffffff" font-size="12.5" font-weight="700" class="sans">Dashboards  •  OEE  •  MES / ERP Link</text>
+<text x="18" y="68" fill="#94a3b8" font-size="12" font-weight="600" class="sans">AI for predictive analysis &amp; optimization</text>
+<path d="M183 82 l0 10 m-5 -5 l5 5 l5 -5" fill="none" stroke="#475569" stroke-width="1.5" transform="rotate(180 183 87)" />
+<rect x="0" y="96" width="366" height="80" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.2" />
+<rect x="14" y="108" width="30" height="20" rx="6" fill="#10b981" />
+<text x="29" y="122" text-anchor="middle" fill="#0b0f19" font-size="11" font-weight="800" class="sans">L3</text>
+<text x="54" y="123" fill="#a7f3d0" font-size="14" font-weight="800" class="sans">Data Platform</text>
+<text x="18" y="146" fill="#ffffff" font-size="12.5" font-weight="700" class="sans">Go  •  Python  •  PostgreSQL  •  Docker</text>
+<text x="18" y="164" fill="#94a3b8" font-size="12" font-weight="600" class="sans">Real-time monitoring &amp; automatic alerts</text>
+<path d="M183 178 l0 10 m-5 -5 l5 5 l5 -5" fill="none" stroke="#475569" stroke-width="1.5" transform="rotate(180 183 183)" />
+<rect x="0" y="192" width="366" height="80" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2" />
+<rect x="14" y="204" width="30" height="20" rx="6" fill="#38bdf8" />
+<text x="29" y="218" text-anchor="middle" fill="#0b0f19" font-size="11" font-weight="800" class="sans">L2</text>
+<text x="54" y="219" fill="#bae6fd" font-size="14" font-weight="800" class="sans">Connectivity &amp; Edge</text>
+<text x="18" y="242" fill="#ffffff" font-size="12.5" font-weight="700" class="sans">MQTT  •  REST APIs  •  IoT Gateways</text>
+<text x="18" y="260" fill="#94a3b8" font-size="12" font-weight="600" class="sans">Retrofit existing machines, no replacement</text>
+<path d="M183 274 l0 10 m-5 -5 l5 5 l5 -5" fill="none" stroke="#475569" stroke-width="1.5" transform="rotate(180 183 279)" />
+<rect x="0" y="288" width="366" height="80" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2" />
+<rect x="14" y="300" width="30" height="20" rx="6" fill="#f59e0b" />
+<text x="29" y="314" text-anchor="middle" fill="#0b0f19" font-size="11" font-weight="800" class="sans">L1</text>
+<text x="54" y="315" fill="#fde68a" font-size="14" font-weight="800" class="sans">Shop Floor</text>
+<text x="18" y="338" fill="#ffffff" font-size="12.5" font-weight="700" class="sans">Machines  •  Assembly Lines  •  Jigs</text>
+<text x="18" y="356" fill="#94a3b8" font-size="12" font-weight="600" class="sans">Sensors  •  Barcode Scanners  •  Andon</text>
+</g>
+<polygon points="690,400 901,462 690,546 479,462" fill="#050811" opacity="0.85" />
+<line x1="540" y1="162" x2="540" y2="432" stroke="#38bdf8" stroke-width="2" class="bus" opacity="0.7" />
+<line x1="840" y1="162" x2="840" y2="432" stroke="#fbbf24" stroke-width="2" class="bus" opacity="0.7" />
+<g>
+<polygon points="485,432 690,494.0 690,516.0 485,454" fill="#d97706" />
+<polygon points="895,432 690,494.0 690,516.0 895,454" fill="#451a03" />
+<polygon points="690,370.0 895,432 690,494.0 485,432" fill="url(#topL1)" stroke="#f59e0b" stroke-width="1.5" />
+<text x="690" y="430" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800" letter-spacing="0.8" class="sans">MACHINES • SENSORS • BARCODE</text>
+<text x="690" y="448" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700" class="sans">L1: Shop Floor</text>
+</g>
+<g class="t-2">
+<polygon points="690,309.6 875,366 690,426.4 505,366" fill="#050811" opacity="0.6" />
+<polygon points="497,342 690,400.4 690,422.4 497,364" fill="#0284c7" />
+<polygon points="883,342 690,400.4 690,422.4 883,364" fill="#082f49" />
+<polygon points="690,283.6 883,342 690,400.4 497,342" fill="url(#topL2)" stroke="#38bdf8" stroke-width="1.5" />
+<text x="690" y="340" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800" letter-spacing="0.8" class="sans">MQTT • APIs • IoT GATEWAYS</text>
+<text x="690" y="358" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700" class="sans">L2: Connectivity &amp; Edge</text>
+</g>
+<g class="t-3">
+<polygon points="690,223.2 863,276 690,332.8 517,276" fill="#050811" opacity="0.6" />
+<polygon points="509,252 690,306.8 690,328.8 509,274" fill="#059669" />
+<polygon points="871,252 690,306.8 690,328.8 871,274" fill="#022c22" />
+<polygon points="690,197.2 871,252 690,306.8 509,252" fill="url(#topL3)" stroke="#10b981" stroke-width="1.5" />
+<text x="690" y="250" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800" letter-spacing="0.8" class="sans">GO • POSTGRESQL • DOCKER</text>
+<text x="690" y="268" text-anchor="middle" fill="#a7f3d0" font-size="11" font-weight="700" class="sans">L3: Data Platform</text>
+</g>
+<g class="t-4">
+<polygon points="690,136.8 851,186 690,239.2 529,186" fill="#050811" opacity="0.6" />
+<polygon points="521,162 690,213.2 690,235.2 521,184" fill="#6366f1" />
+<polygon points="859,162 690,213.2 690,235.2 859,184" fill="#1e1b4b" />
+<polygon points="690,110.8 859,162 690,213.2 521,162" fill="url(#topL4)" stroke="#a78bfa" stroke-width="1.5" />
+<text x="690" y="160" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="800" letter-spacing="0.8" class="sans">DASHBOARDS • MES • AI</text>
+<text x="690" y="178" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="700" class="sans">L4: Apps &amp; AI</text>
+</g>
+<g transform="translate(46, 520)" font-size="12" class="sans" fill="#94a3b8">
+  <circle cx="5" cy="-4" r="4" fill="#fbbf24" />
+  <text x="18" y="0">Principle: <tspan fill="#f8fafc" font-weight="700">upgrade existing lines with data, IoT and software, without replacing the machines</tspan></text>
+</g>
+</svg>
