@@ -58,16 +58,19 @@
 
 ## 🧰 Toolbox
 
-<div align="center">
+**Tech stack**
 
-| Area | Tools |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,py,java,postgres,mysql,docker,linux,nginx,aws&theme=dark" alt="Go, Python, Java, PostgreSQL, MySQL, Docker, Linux, NGINX, AWS" />
+</p>
+
+**Engineering skills**
+
+| Area | Skills |
 | :-- | :-- |
 | **⚙️ Manufacturing** | `Inventor` • `AutoCAD` • `Lean` • `5S` • `Line balancing` • `Jig & fixture design` |
-| **📡 Connectivity & Data** | <img src="https://skillicons.dev/icons?i=go,py,java,postgres,mysql&theme=dark" alt="Go, Python, Java, PostgreSQL, MySQL" /> &nbsp; `MQTT` • `REST APIs` • `IoT` |
-| **🐳 Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,linux,nginx,aws&theme=dark" alt="Docker, Linux, NGINX, AWS" /> &nbsp; `Cloud & On-Premise LAN` |
-| **🤖 AI** | AI-assisted development • Industrial data-to-AI for predictive analysis |
-
-</div>
+| **📡 Connectivity** | `MQTT` • `REST APIs` • `IoT` • `Cloud & On-Premise LAN` |
+| **🤖 AI** | `AI-assisted development` • `Industrial data-to-AI` • `Predictive analysis` |
 
 ---
 
