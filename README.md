@@ -58,19 +58,9 @@
 
 ## 🧰 Toolbox
 
-**Tech stack**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,py,java,postgres,mysql,docker,linux,nginx,aws&theme=dark" alt="Go, Python, Java, PostgreSQL, MySQL, Docker, Linux, NGINX, AWS" />
-</p>
-
-**Engineering skills**
-
-| Area | Skills |
-| :-- | :-- |
-| **⚙️ Manufacturing** | `Inventor` • `AutoCAD` • `Lean` • `5S` • `Line balancing` • `Jig & fixture design` |
-| **📡 Connectivity** | `MQTT` • `REST APIs` • `IoT` • `Cloud & On-Premise LAN` |
-| **🤖 AI** | `AI-assisted development` • `Industrial data-to-AI` • `Predictive analysis` |
+<div align="center">
+  <img src="./assets/toolbox.svg" alt="Toolbox: Inventor, AutoCAD, Lean, 5S, Line Balancing, Jig &amp; Fixture · MQTT, REST APIs, IoT, Cloud &amp; LAN · Go, Python, Java, PostgreSQL, MySQL · Docker, Linux, NGINX, AWS · Claude, Gemini, Predictive Analytics" width="100%" />
+</div>
 
 ---
 
