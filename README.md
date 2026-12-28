@@ -59,7 +59,7 @@
 ## 🧰 Toolbox
 
 <div align="center">
-  <img src="./assets/toolbox.svg" alt="Toolbox: Inventor, AutoCAD, Lean, 5S, Line Balancing, Jig &amp; Fixture · MQTT, REST APIs, IoT, Cloud &amp; LAN · Go, Python, Java, PostgreSQL, MySQL · Docker, Linux, NGINX, AWS · Claude, Gemini, Predictive Analytics" width="100%" />
+  <img src="./assets/toolbox.svg" alt="Toolbox: Inventor, AutoCAD, Lean, 5S, Line Balancing, Jig &amp; Fixture · PLC, CNC / G-code, Barcode Traceability, ESP32, Raspberry Pi · MQTT, Kafka, RabbitMQ, REST APIs, Cloud &amp; LAN · Go, Python, Java, Spring Boot, PostgreSQL, MySQL · Docker, Linux, NGINX, AWS · Claude, Gemini, Predictive Analytics" width="100%" />
 </div>
 
 ---
