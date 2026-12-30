@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://toannguyenit.com/">
-  <img src="./assets/hero-smart-factory.svg" alt="Toan Nguyen – Smart Factory & Industrial IoT Engineer" width="100%" />
+  <img src="./assets/hero-smart-factory.svg" alt="Toan Nguyen – ME & SE" width="100%" />
 </a>
 
 <br />
 
 <a href="https://toannguyenit.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=820&lines=Smart+Factory+%26+Industrial+IoT+Engineer;Manufacturing+Engineering+%2B+Software;Machines+%E2%86%92+Data+%E2%86%92+Decisions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=820&lines=ME+%26+SE;Manufacturing+Engineering+%2B+Software;Machines+%E2%86%92+Data+%E2%86%92+Decisions" alt="Typing SVG" />
 </a>
 
 <p align="center">
