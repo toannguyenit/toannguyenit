@@ -47,8 +47,7 @@
   <text x="140" y="20" fill="#f8fafc" font-size="12" font-weight="600" class="sans">Manufacturing  |  Automation  |  Software</text>
 
   <text x="0" y="76" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="-1" class="sans">Toan Nguyen</text>
-  <text x="0" y="120" fill="url(#titleHighlight)" font-size="33" font-weight="800" letter-spacing="-0.8" class="sans">Smart Factory &amp;</text>
-  <text x="0" y="159" fill="#f8fafc" font-size="33" font-weight="800" letter-spacing="-0.8" class="sans">Industrial IoT Engineer</text>
+  <text x="0" y="146" fill="url(#titleHighlight)" font-size="52" font-weight="800" letter-spacing="-1" class="sans">ME &amp; SE</text>
 
   <text x="0" y="200" fill="#cbd5e1" font-size="14.5" class="sans">Connecting <tspan fill="#ffffff" font-weight="700">machines</tspan>, collecting <tspan fill="#ffffff" font-weight="700">production data</tspan>,</text>
   <text x="0" y="222" fill="#cbd5e1" font-size="14.5" class="sans">and turning it into decisions for the shop floor,</text>
